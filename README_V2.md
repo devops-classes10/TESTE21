@@ -6,8 +6,5 @@ NEW TESTE 21
 
 UPDATING NEW info "bla bla bla"
 
-<<<<<<< HEAD
 NEW INFO ROB 12/15/2026
-=======
-TESTE21 15.12
->>>>>>> b8e26a0 (new info Yago)
+
