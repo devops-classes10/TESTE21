@@ -6,6 +6,10 @@ NEW TESTE 21
 
 UPDATING NEW info "bla bla bla"
 
+<<<<<<< HEAD
 NEW INFO ROB 12/15/2026
 
 ADD YAGO INFO
+=======
+----TESTE21 15.12
+>>>>>>> git_yago
