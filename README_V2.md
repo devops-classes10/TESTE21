@@ -9,7 +9,36 @@ UPDATING NEW info "bla bla bla"
 <<<<<<< HEAD
 NEW INFO ROB 12/15/2026
 
+<<<<<<< HEAD
 ADD YAGO INFO
 =======
 ----TESTE21 15.12
 >>>>>>> git_yago
+=======
+
+STARTING 12/22/2026
+
+
+
+Rob's Part
+
+
+
+
+
+
+
+
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+Yago's Part
+
+Listen to the sound "Another day in the paradise" - Phill Colins
+
+
+
+
+
+
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+>>>>>>> 3b357b23d31461a20623829edf893b22974de9ef
